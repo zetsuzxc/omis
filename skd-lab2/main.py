@@ -1,4 +1,3 @@
-"""Запуск: python main.py [--base] [--check card|biometric]"""
 import argparse
 import logging
 
